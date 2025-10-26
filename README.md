@@ -1,8 +1,5 @@
 # 🤖 HireSense AI – Intelligent Resume Screening & Ranking System
 
-## 🌐 Live Demo  
-You can check out the live demo of the system here: [Live Demo - HireSense AI](https://hiresense-ai-qesi8wq.streamlit.app/)
-
 ## 📌 Overview  
 **HireSense AI** is an intelligent recruitment tool that uses **AI and NLP** to automatically screen, evaluate, and rank resumes based on job-specific requirements. It helps recruiters identify the most suitable candidates with minimal effort.
 
@@ -35,10 +32,5 @@ You can check out the live demo of the system here: [Live Demo - HireSense AI](h
 ### 🔹 Prerequisites  
 - Python 3.8+  
 - pip (Python package manager)  
+ 
 
-### 🔹 Steps  
-```bash
-git clone https://github.com/Yashrajgithub/HireSense-AI.git
-cd HireSense-AI  
-pip install -r requirements.txt  
-streamlit run app.py  
